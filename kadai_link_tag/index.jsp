@@ -5,6 +5,6 @@
 	</head>
 	<body>
 		<a href="<%= request.getContextPath() %>/linkservlet?name=侍太郎">名前「侍太郎」をServletに送信</a>
-		<p>${data}</p>
+		<p>${message}</p>
 	</body>
 </html>

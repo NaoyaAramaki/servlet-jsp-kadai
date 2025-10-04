@@ -23,7 +23,7 @@ public class LinkServlet extends HttpServlet {
 		}
 		
 		// フォワードによる画面遷移
-		request.setAttribute("data", msg);
+		request.setAttribute("message", msg);
 		RequestDispatcher dispatcher = request.getRequestDispatcher("index.jsp");
 		dispatcher.forward(request, response);
 		
